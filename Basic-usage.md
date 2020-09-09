@@ -41,7 +41,7 @@ If you want to know how to write your own dialogues, please visit [this page](ht
 ***
 
 ## Using the sprite
-To use the sprite you require using PIXI to insert at least **two** sprites into your ROM.
+To use the sprite you require using PIXI to insert at least **two** sprites into your ROM. You also **need** to utilize the included ExGFX file in order to have proper graphics for the arrows.
 
 The main sprite is `vwf.cfg` which can be found inside the `vwf` folder. This sprite **is** the main engine of the dialog system, you really don't need to touch this file at all under any circumstance.
 
