@@ -1,4 +1,4 @@
-Writing diaglogues is very similar to write a forum post. You type things and these things will be shown in game just fine, you can even use a few tags to alter the text or do some special things while the dialogs are being written on the screen.
+Writing diaglogues is very similar to write an HTML doc; you type things and these things will be shown in game just fine, the tool also treats line breaks as spaces.
 
 ## Text
 
@@ -9,10 +9,13 @@ The available characters with the default font can be found in `defs.txt` or in 
 > 0123456789<br>
 > !?["]":;&()'.,=-+/*%[...]
 
-## User defined tags
+Each character is assigned an ID which will be interpreted by the system to write text in game. The first character on the definitions file will be assigned the ID 0x00, the next one 0x01 and so on. Note that each ID is assigned to **one** character or one tag. If you ever need to use more than one character per ID, you can define them as a **tag**.
 
-From the original doc:
-> Basing on the definition, the tool converts characters in VWF scripts into the hex numbers. You write characters and/or tags in the file. Each character or tag will be associated with the number in numerical order; in other words, the first character or tag is 0x00, the next one is 0x01, and so on. Note that each number is assigned to 'one' character or one tag. If you want to use 2 or more characters for the number, you have to specify it as a tag, which is quoted by '[' and ']'. You can also use a tag when the character was duplicated with other, as they will be treated as another character. Also, any white space in the definition file will all be ignored, so you may want to separate each character or tag with some spaces to make it more readable, or at least break a line per 8 numbers or so, so that you don't get confused in case you take a look at it later.
+User defined **tags** are declared by enclosing a set of characters between `[` and `]`, you can even define already *defined* characters in a tag. Any white space in the tag themselves **will** be completely ignored. There's also a set of reserved tags that you can't use, they're defined in the next section.
+
+The definition file will ignore any white space in it, so you can rearrange the list of characters into something more readable.
+
+You can write comments into your text file by writting them after `//`.
 
 ## Default tags/commands
 The commands or default tags use character IDs after 0x80. These commands don't display text, but they enable some customization options to the dialog itself.
