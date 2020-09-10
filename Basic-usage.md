@@ -7,7 +7,6 @@ To be able to use this resource you will need to follow everything in this page.
 * [AddMusicK 1.0.6](https://www.smwcentral.net/?p=section&a=details&id=17546)
 * [PIXI 1.2.15](https://www.smwcentral.net/?p=section&a=details&id=23755) or superior
 * [Python 3](https://www.python.org) (any version should work, but I only tested it with Python 3.7)
-* `argparse` module for python. You can download it via command line with `pip3 install argparse`
 
 **NOTE:** Before continuing this guide, you **NEED** to have AddMusicK **installed** before inserting the sprite! You have been warned.
 
