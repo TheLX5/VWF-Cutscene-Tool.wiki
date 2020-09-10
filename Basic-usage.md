@@ -6,7 +6,8 @@ To be able to use this resource you will need to follow everything in this page.
 * A Super Mario World ROM, it can be enhanced with Vitor Vilela's [SA-1 Pack](https://github.com/VitorVilela7/SA1-Pack)
 * [AddMusicK 1.0.6](https://www.smwcentral.net/?p=section&a=details&id=17546)
 * [PIXI 1.2.15](https://www.smwcentral.net/?p=section&a=details&id=23755) or superior
-* [Python 3](https://www.python.org) (any version should work, but I only tested it with Python 3.7)
+* [Python 3.7+](https://www.python.org) (any version should work, but I only tested it with Python 3.7)
+* `argparse` module for python. You can download it via command line with `pip3 install argparse`
 
 **NOTE:** Before continuing this guide, you **NEED** to have AddMusicK **installed** before inserting the sprite! You have been warned.
 
