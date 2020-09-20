@@ -36,5 +36,14 @@ The text displayed on the screen has some special specifications that can be fol
 
 WIP
 
+## ASM Code execution
+Version 2.0 adds a way to execute ASM routines, be it once or every frame. Such feature is super useful and you **must** know what specifications and limitations it has:
+* It **must** return in a `RTL`
+* You're allowed to write **anything** that asar and PIXI accepts, the script will not touch your ASM code and you're 100% responsible of what you write
+* The data bank is set to `$7E` (`$40` on SA-1 ROMs)
+* A is set to **8-bit**, XY are set to **16-bit**
+* Data bank, Y, Direct Page and Processor Status are preserved
+* If your code runs every frame, it will be executed **before** AddMusicK code, ExAnimation handler and Mario pose handler
+
 ## SA-1 Support
 Support for Vitor Vilela's SA-1 Pack is here, but not in the way you'd expect it. Since the sprite's code run on SA-1 and most of the code in the game loop are registers, the code is forced to run on SNES side at all times. There's no performance gains in making it run on SA-1 since there's not much happening on screen. It'd also make the code way more complex to get some things to run on SA-1 side.
