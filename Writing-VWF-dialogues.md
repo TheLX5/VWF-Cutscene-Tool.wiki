@@ -63,9 +63,9 @@ The commands or default tags use character IDs after 0x80. These commands don't 
 
 | Tag | Command ID | Description |
 | :----: | :----: | :---- |
-| `[exani manual=slot *,frame *]` | `0x9B` | Modifies the specified Manual Trigger **slot** with the specified **frame** value. The specified values must be **hexadecimal**.|
-| `[exani custom=slot *, enable|disable]` | `0x9C` | **Enables** or **disables** the specified Custom Trigger **slot**. The specified value must be **hexadecimal**.|
-| `[exani one shot=slot *, enable|disable]` | `0x9D` | **Enables** or **disables** the specified One Shot Trigger **slot**. The specified value must be **hexadecimal**.|
+| `[exani manual=slot *, frame*]` | `0x9B` | Modifies the specified Manual Trigger **slot** with the specified **frame** value. The specified values must be **hexadecimal**. |
+| `[exani custom=slot *,*]` | `0x9C` | **Enables** or **disables** the specified Custom Trigger **slot**.<br>The second argument can only be **enable** or **disable**.<br>The specified value must be **hexadecimal**.|
+| `[exani one shot=slot *,*]` | `0x9D` | **Enables** or **disables** the specified One Shot Trigger **slot**.<br>The second argument can only be **enable** or **disable**.<br>The specified value must be **hexadecimal**.|
 
 ### Jump and branch related tags
 
@@ -85,7 +85,7 @@ The commands or default tags use character IDs after 0x80. These commands don't 
 | `[switch=on]` | `0x94` | Sets the ON/OFF switch to **ON**. |
 | `[switch=off]` | `0x95` | Sets the ON/OFF switch to **OFF**. |
 | `[switch=toggle]` | `0x96` | **Toggles** the ON/OFF switch status. |
-| `[asm=once]*[/asm]` | `0xA0` | Executes the ASM code between the tags **once**. |
-| `[asm=always]*[/asm]` | `0xA1` | Executes the ASM code between the tags **every** frame. |
+| `[asm=once]*[/asm]` | `0xA0` | Executes the ASM code between the tags **once**.<br>Read [this](https://github.com/TheLX5/VWF-Cutscene-Tool/wiki/Detailed-Specifications#asm-code-execution) for details. |
+| `[asm=always]*[/asm]` | `0xA1` | Executes the ASM code between the tags **every** frame.<br>Read [this](https://github.com/TheLX5/VWF-Cutscene-Tool/wiki/Detailed-Specifications#asm-code-execution) for details. |
 | `[asm=stop]` | `0xA2` | Stops the ASM routine that is being executed **every** frame. |
-| `[compare=*,*,*,*,*]` | `0x98` | Compares the value in a **24-bit address** with an **8-bit value**.<br>The expected inputs are:<ul><li>24-bit address whose value will be used in the comparison.</li><li>Comparison type. Valid values: `equal`, `not equal`, `greater`, `less`</li><li>8-bit value which will be used as a comparator.</li><li>Label where the code will jump to if the comparison result is **true**.</li><li>Label where the script will jump to if the comparison result is **false**.</li>|
+| `[compare=*,*,*,*,*]` | `0x98` | Compares the value in a **24-bit address** with an **8-bit value**.<br>The expected inputs are:<ul><li>24-bit address whose value will be used in the comparison.</li><li>Comparison type. Valid values: `equal`, `not equal`, `greater`, `less`</li><li>8-bit value which will be used as a comparator.</li><li>Label where the code will jump to if the comparison result is **true**.</li><li>Label where the script will jump to if the comparison result is **false**.</li></ul>Every value listed here must be **hexadecimal**.|
