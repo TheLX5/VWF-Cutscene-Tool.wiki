@@ -84,7 +84,7 @@ The commands or default tags use character IDs after 0x80. These commands don't 
 | `[end=*]` | `0x80` | Ends the VWF scene/dialog.<br>Valid values:<ul><li>`00-1F`: Activates the screen exit whose screen number is corresponding to the specified number.</li><li>`exit`: Exits the level without activating events.</li><li>`goal`: Exits the level activating the normal exit event</li><li>`sgoal`: Exits the level and activates the Secret Exit #1</li></ul> |
 | `[switch=on]` | `0x94` | Sets the ON/OFF switch to **ON**. |
 | `[switch=off]` | `0x95` | Sets the ON/OFF switch to **OFF**. |
-| `[switch=toggle]` | `0x` | **Toggles** the ON/OFF switch status. |
+| `[switch=toggle]` | `0x96` | **Toggles** the ON/OFF switch status. |
 | `[asm=once]*[/asm]` | `0xA0` | Executes the ASM code between the tags **once**. |
 | `[asm=always]*[/asm]` | `0xA1` | Executes the ASM code between the tags **every** frame. |
 | `[asm=stop]` | `0xA2` | Stops the ASM routine that is being executed **every** frame. |
