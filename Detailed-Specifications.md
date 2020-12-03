@@ -3,7 +3,7 @@ Here you can find specifications about several things of the VWF system itself.
 WIP SECTION!!!!
 
 ## RAM Usage
-Since the level isn't being rendered, using the reserved RAM for level data is fair play. This system makes use of it to store several things.
+Since the level isn't being used nor rendered, using the reserved RAM for level data is fair play. This system makes use of it to store several things.
 
 WIP
 
@@ -23,7 +23,7 @@ VWF Cutscene Tool *completely* overrides the original game loop in order to show
 
 * While the system comes in a sprite form, once the "level" fully loads, any other sprite becomes unoperative since the SNES CPU will be busy running a new game loop.
 * The game is unable to run UberASM codes (except for NMI's hijack), so you can't really affect the system by injecting code outside it.
-* There are a *lot* of unused cycles due to this running its own game loop, which they could be used for something else.
+* There are a *lot* of unused cycles due to this running its own game loop, which they could be used for something else, like custom ASM scripts (which are detailed below)
 
 ## VWF Text
 The text displayed on the screen has some special specifications that can be followed in order to create custom fonts.
@@ -42,7 +42,7 @@ Version 2.0 adds a way to execute ASM routines, be it once or every frame. Such 
 * You're allowed to write **anything** that asar and PIXI accepts, the script will not touch your ASM code and you're 100% responsible of what you write
 * The data bank is set to `$7E` (`$40` on SA-1 ROMs)
 * A is set to **8-bit**, XY are set to **16-bit**
-* Data bank, Y, Direct Page and Processor Status are preserved
+* Data bank, Y, Direct Page and Processor Status are preserved prior executing the custom code
 * If your code runs every frame, it will be executed **before** AddMusicK code, ExAnimation handler and Mario pose handler
 
 ## SA-1 Support
